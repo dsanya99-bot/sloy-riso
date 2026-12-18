@@ -1,0 +1,620 @@
+/* The index and the press use the same paper ratio and registered colours as the prints. */
+.sloy-home-board.sloy-home-ab[data-sloy-home-page]{
+  --teeth:polygon(0.00% 0%,0.83% 92%,1.67% 0%,2.50% 92%,3.33% 0%,4.17% 92%,5.00% 0%,5.83% 92%,6.67% 0%,7.50% 92%,8.33% 0%,9.17% 92%,10.00% 0%,10.83% 92%,11.67% 0%,12.50% 92%,13.33% 0%,14.17% 92%,15.00% 0%,15.83% 92%,16.67% 0%,17.50% 92%,18.33% 0%,19.17% 92%,20.00% 0%,20.83% 92%,21.67% 0%,22.50% 92%,23.33% 0%,24.17% 92%,25.00% 0%,25.83% 92%,26.67% 0%,27.50% 92%,28.33% 0%,29.17% 92%,30.00% 0%,30.83% 92%,31.67% 0%,32.50% 92%,33.33% 0%,34.17% 92%,35.00% 0%,35.83% 92%,36.67% 0%,37.50% 92%,38.33% 0%,39.17% 92%,40.00% 0%,40.83% 92%,41.67% 0%,42.50% 92%,43.33% 0%,44.17% 92%,45.00% 0%,45.83% 92%,46.67% 0%,47.50% 92%,48.33% 0%,49.17% 92%,50.00% 0%,50.83% 92%,51.67% 0%,52.50% 92%,53.33% 0%,54.17% 92%,55.00% 0%,55.83% 92%,56.67% 0%,57.50% 92%,58.33% 0%,59.17% 92%,60.00% 0%,60.83% 92%,61.67% 0%,62.50% 92%,63.33% 0%,64.17% 92%,65.00% 0%,65.83% 92%,66.67% 0%,67.50% 92%,68.33% 0%,69.17% 92%,70.00% 0%,70.83% 92%,71.67% 0%,72.50% 92%,73.33% 0%,74.17% 92%,75.00% 0%,75.83% 92%,76.67% 0%,77.50% 92%,78.33% 0%,79.17% 92%,80.00% 0%,80.83% 92%,81.67% 0%,82.50% 92%,83.33% 0%,84.17% 92%,85.00% 0%,85.83% 92%,86.67% 0%,87.50% 92%,88.33% 0%,89.17% 92%,90.00% 0%,90.83% 92%,91.67% 0%,92.50% 92%,93.33% 0%,94.17% 92%,95.00% 0%,95.83% 92%,96.67% 0%,97.50% 92%,98.33% 0%,99.17% 92%,100.00% 0%,100% 100%,0 100%);
+  --lemon:#ffe99a;--cream:#ffefcc;--jet:#141416;
+  & .sloy-home-top{border:0;min-height:clamp(74px,10svh,108px);gap:clamp(16px,1.7vw,36px)}
+  & .sloy-home-top .sloy-home-fast{margin-left:auto;order:1;font-weight:630;font-size:clamp(16px,1.18vw,24px);text-decoration:none;padding-block:10px}
+  & .sloy-home-top .sloy-home-fast:hover{text-decoration:underline}
+  & .sloy-home-top .sloy-home-menu,& .sloy-home-indexhead button{order:3;display:inline-flex;gap:18px;align-items:center;justify-content:center;min-height:48px;margin:0;background:var(--jet);border:0;color:white;padding:12px 20px;font-size:17px;letter-spacing:-.025em;font-weight:600}
+  & .sloy-home-top .sloy-home-menu i{height:11px;width:22px;border-block:2px solid;transform:skewX(-24deg);transition:transform .3s}
+  & .sloy-home-top .sloy-home-menu:hover i{transform:skewX(-24deg) scaleY(.6)}
+  & .sloy-home-top .sloy-home-menu:hover,& .sloy-home-indexhead button:hover{background:var(--blue);text-decoration:none}
+  & .sloy-home-stage .sloy-home-top .sloy-home-motion{order:2}
+  & .sloy-home-top.sloy-home-away{z-index:35}
+  & [data-sloy-home-section][tabindex="-1"]:focus{outline:0}
+  & .sloy-home-stage .sloy-home-top.sloy-home-away .sloy-home-menu{position:fixed;right:clamp(16px,2vw,40px);top:18px;z-index:35;color:#fff;background:var(--jet);box-shadow:0 2px 12px #00000014;animation:sloy-home-linein .25s ease-out}
+  & .sloy-home-top.sloy-home-away .sloy-home-menu:hover{background:var(--red)}
+  & .sloy-home-index{position:fixed;inset:0;border:0;padding:0;width:100%;height:100dvh;max-height:100dvh;max-width:none;overflow:auto;background:var(--blue);color:white;margin:0;overscroll-behavior:contain}
+  & .sloy-home-index[open]{display:flex;flex-direction:column}
+  & .sloy-home-index::backdrop{background:#12121a80}
+  & .sloy-home-indexhead{display:flex;align-items:center;gap:1.8vw;padding:20px var(--g);position:relative;z-index:2}
+  & .sloy-home-word{font-size:clamp(36px,4vw,60px);letter-spacing:-.08em;font-weight:850;line-height:1;text-decoration:none}
+  & .sloy-home-indexhead>span{font-size:14px;line-height:1.2;font-weight:560}
+  & .sloy-home-indexhead button{margin-left:auto;background:#fff;color:var(--jet)}
+  & .sloy-home-indexhead button:hover{background:var(--red)}
+  & .sloy-home-indexhead button span{font-size:30px;font-weight:440;line-height:.65}
+  & .sloy-home-indexbody{display:grid;grid-template-columns:1fr 1fr;gap:4.2vw;align-items:center;padding:0 var(--g) 4svh;flex:1}
+  & #sloy-home-nav{display:grid;gap:0;margin:0;align-content:center}
+  & #sloy-home-nav a{display:flex;align-items:center;gap:clamp(18px,2vw,48px);font:630 clamp(32px,min(4.6vw,6.38svh),112px)/1.1 var(--font);letter-spacing:-.032em;text-decoration:none;text-transform:uppercase;color:white;min-height:44px;padding-block:.053em;transition:color .2s}
+  & #sloy-home-nav small{font:570 clamp(12px,1vw,18px)/1 SloyOnest,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  & #sloy-home-nav a span{opacity:0;transition:opacity .2s,transform .3s;transform:translate(-14px,9px);font:500 .95em/1 Arial}
+  & #sloy-home-nav a:is(:focus-visible,[aria-current="location"]){color:var(--lemon)}
+  & #sloy-home-nav a:is(:focus-visible,[aria-current="location"]) span{opacity:1;transform:none}
+  & .sloy-home-indexart{display:grid;justify-items:center;align-items:center;gap:7vh}
+  & .sloy-home-indexart p{font-size:clamp(16px,1.3vw,26px);text-align:center;font-weight:550}
+  & .sloy-home-pile{position:relative;width:min(29vw,38svh);aspect-ratio:840/1188;transform:rotate(-6deg);isolation:isolate}
+  & .sloy-home-pile::before,& .sloy-home-pile::after{content:"";position:absolute;inset:0;background:var(--red);transform:rotate(13deg);box-shadow:2px 6px 20px #0002;z-index:-1}
+  & .sloy-home-pile::before{transform:rotate(21deg);background:var(--lemon)}
+  & .sloy-home-indexpaper{position:absolute;inset:0;background:var(--paper);box-shadow:0 8px 24px #0002}
+  & .sloy-home-indexpaper img{width:100%;height:100%;object-fit:contain}
+  & .sloy-home-indexpaper[data-sloy-home-wide]{inset:50% -20% auto;aspect-ratio:1440/660;transform:translateY(-50%) rotate(7deg);display:grid;place-items:center}
+  & .sloy-home-indexpaper[data-sloy-home-wide] img{height:auto}
+  & .sloy-home-hero{padding-top:2svh}
+  & .sloy-home-hero h1{letter-spacing:-.039em}
+  & .sloy-home-choice{margin-top:1vw}
+  & .sloy-home-info{gap:2.3vw}
+  & .sloy-home-entry{padding-top:20px;border:0;position:relative}
+  & .sloy-home-entry>button{gap:12px;justify-content:start}
+  & .sloy-home-entry>button::before{content:"";width:.68em;height:.68em;flex-shrink:0;background:var(--blue);border-radius:50%}
+  & .sloy-home-entry:not(:first-child)>button::before{background:var(--red);box-shadow:.35em 0 var(--blue);margin-right:.35em}
+  & .sloy-home-entry>button span:last-child{margin-left:auto;transition:transform .22s}
+  & .sloy-home-entry>button:hover span:last-child{transform:rotate(9deg) translate(2px,-3px)}
+  & .sloy-home-entry p{max-width:38ch}
+  & .sloy-home-entry>div button:last-child{color:var(--blue)}
+  & .sloy-home-entry>div{justify-content:flex-start;gap:0 20px}
+  & #sloy-home-prints{position:relative;z-index:1;padding-bottom:clamp(80px,9vw,180px)}
+  & .sloy-home-stage #sloy-home-layers{
+    background:var(--lemon);padding:clamp(70px,9vw,175px) var(--g) clamp(64px,9vw,170px);
+    border:0;clip-path:polygon(0 3vw,100% 0,100% 100%,0 100%);position:relative;margin-top:-1.5vw;gap:1.5vw 6%
+  }
+  & .sloy-home-stage .sloy-home-inks [aria-pressed="true"]{background:var(--blue);color:#fff}
+  & .sloy-home-stage .sloy-home-inks button{background:transparent;border-color:var(--dark)}
+  & .sloy-home-stage .sloy-home-inks [aria-pressed="true"]{background:var(--jet)}
+  & .sloy-home-layer .sloy-home-formcost{border:0;padding:15px 0}
+  & .sloy-home-layer .sloy-home-formcost i{width:42px;height:42px}
+  & .sloy-home-layer .sloy-home-formcost span:last-child i{box-shadow:21px 0 var(--blue)}
+  & .sloy-home-stage .sloy-home-arttabs [aria-pressed=true]{color:var(--blue)}
+  & .sloy-home-stage .sloy-home-explain h3{font-size:clamp(44px,5.15vw,112px);line-height:1.04}
+  & .sloy-home-artwork .sloy-home-compare{outline:none;box-shadow:2px 16px 28px #3328091a}
+  & .sloy-home-stage #sloy-home-layers .sloy-home-action{color:white;background:var(--dark)}
+  & .sloy-home-stage #sloy-home-estimate{border:none;position:relative;z-index:2;isolation:isolate}
+  & #sloy-home-estimate::before{
+    content:"";position:absolute;top:-1px;width:100%;height:1.45vw;background:linear-gradient(to right,var(--paper) 46.74%,var(--red) 46.74%);
+    transform:translateY(-93%);clip-path:var(--teeth)
+  }
+  & #sloy-home-estimate .sloy-home-tiers button{transition:background-color .2s,transform .2s}
+  & #sloy-home-estimate .sloy-home-tiers button:not([aria-pressed=true]):hover{background:var(--lemon);transform:translateY(-4px);text-decoration:none}
+  & #sloy-home-date{background:#fff;position:relative;align-items:center;padding-block:clamp(60px,8vw,160px);grid-template-columns:1.07fr .93fr}
+  & .sloy-home-calendar{position:relative;gap:17px;transform-origin:50% 50%;padding:clamp(23px,3vw,75px);background:var(--cream);box-shadow:2px 3px 1px #caa987,5px 8px 0 var(--cream),6px 9px 1px #ceaf8e,10px 14px 0 var(--cream),10px 15px 1px #dfc1a4,7px 22px 36px #3118001d;transform:rotate(calc(2deg + 7deg * var(--swing,0)))}
+  & .sloy-home-tearoff{position:relative;color:var(--sky)}
+  & .sloy-home-rings{position:absolute;top:calc(clamp(23px,3vw,75px)*-1 - 1.32vw);left:0;width:100%;height:clamp(30px,3.25vw,56px);display:flex;justify-content:space-around}
+  & .sloy-home-rings i{display:block;position:relative;background:var(--jet);border-radius:90px;width:clamp(7px,.7vw,14px);box-shadow:2px 3px #0002}
+  & .sloy-home-pagehead{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:clamp(17px,1.4vw,30px);letter-spacing:-.032em;font-weight:650}
+  & .sloy-home-bigday{display:flex;justify-content:center;gap:18px;align-items:end;margin:16px 0 12px;text-transform:uppercase;perspective:1000px}
+  & .sloy-home-bigday b{font:680 clamp(100px,12vw,292px)/1 var(--font);letter-spacing:-.06em;transform-origin:50% 0}
+  & .sloy-home-bigday span{font:600 clamp(23px,2.5vw,62px)/1 var(--font);max-width:8.2em;letter-spacing:-.02em}
+  & .sloy-home-pen{height:105%;width:100%;position:absolute;inset:12% 0 0;pointer-events:none;mix-blend-mode:multiply}
+  & .sloy-home-pen path{stroke-dasharray:1;stroke-dashoffset:var(--swipe,0)}
+  & .sloy-home-calendar .sloy-home-days>div{padding-block:9px;border-color:#1115}
+  & .sloy-home-calendar .sloy-home-days strong{font-size:clamp(23px,2.05vw,46px)}
+  & .sloy-home-calendar .sloy-home-timingnote{gap:6px}
+  & .sloy-home-calendar .sloy-home-timingnote p{font-size:clamp(14px,1.02vw,19px)}
+  & .sloy-home-when h2{font-size:clamp(54px,5.7vw,118px)!important}
+  & .sloy-home-when input{font-family:var(--font);color:var(--blue);border:0;border-bottom:2px solid;padding-left:0;font-weight:570}
+  & .sloy-home-when input:focus-visible{outline-offset:5px}
+  & #sloy-home-proof{border:0;position:relative;padding-block:clamp(54px,7vw,160px) clamp(64px,9vw,180px);isolation:isolate}
+  & #sloy-home-proof:before{content:"";position:absolute;top:1px;left:0;right:0;transform:translateY(-98%);background:var(--blue);height:6vw;clip-path:polygon(0 5%,35% 70%,66% 12%,84% 82%,100% 45%,100% 100%,0 100%);z-index:-1}
+  & .sloy-home-checks{gap:3.5vw}
+  & .sloy-home-checks>div:nth-child(2){margin-top:4vw}
+  & .sloy-home-checks button.sloy-home-fragment{display:block;padding:0;border:0;min-height:0;width:100%;cursor:zoom-in;aspect-ratio:1;border-radius:50%}
+  & .sloy-home-checks>div:nth-child(2) .sloy-home-fragment{border-radius:50% 50% 0 0}
+  & .sloy-home-checks>div:nth-child(3) .sloy-home-fragment{border-radius:0 0 50% 50%}
+  & .sloy-home-checks .sloy-home-fragment img{width:218%;left:19%;top:-60.5%}
+  & .sloy-home-checks>div:first-child img{transform-origin:14% 28%}
+  & .sloy-home-checks>div:nth-child(2) img{width:163%;left:-31%;top:-43%}
+  & .sloy-home-checks>div:nth-child(3) img{width:210%;left:-24%;top:-50%}
+  & .sloy-home-fragment span{position:absolute;left:50%;top:50%;width:56px;height:56px;display:grid;place-items:center;transform:translate(-50%,-50%);font:410 38px/1 Arial;background:var(--jet);color:white;border-radius:50%;opacity:0;transition:opacity .2s}
+  & .sloy-home-fragment:is(:hover,:focus-visible) span{opacity:1}
+  & #sloy-home-proof>p{max-width:61ch;border:0;text-align:center;justify-self:center;margin-top:12px;padding:0;color:var(--lemon);font-size:clamp(20px,2.05vw,38px);font-weight:570}
+  & #sloy-home-pickup{background:var(--blue);padding:0;gap:0;grid-template-columns:1.08fr 1fr;align-items:stretch}
+  & .sloy-home-yard{align-self:center;width:100%;min-width:0;max-width:none}
+  & .sloy-home-gate{width:100%}
+  & #sloy-home-pickup>div:not(.sloy-home-yard){padding:var(--space) var(--g);align-content:center;background:var(--cream);border-radius:25vw 25vw 0 0}
+  & .sloy-home-stage #sloy-home-pickup h2{font-size:clamp(38px,3.74vw,93px);line-height:1.08;text-align:center;max-width:15em;margin:auto}
+  & #sloy-home-pickup :is(p,strong){text-align:center;justify-self:center;max-width:42ch}
+  & #sloy-home-pickup strong{color:var(--blue)}
+  & #sloy-home-faq{padding-block:clamp(62px,8.5vw,190px);border:0;position:relative;display:grid;grid-template-columns:1fr 1.32fr;grid-template-rows:auto 1fr;align-content:start;gap:3vw 6vw}
+  & #sloy-home-faq h2{grid-area:1/1}
+  & .sloy-home-book{grid-area:2/1;position:relative;width:76%;margin:0 auto;aspect-ratio:1/1;align-self:start}
+  & .sloy-home-book img{position:absolute;width:79%;inset:0 auto auto 0;transform:rotate(calc(-7deg + 20deg * var(--flip,0)));transform-origin:50% 70%}
+  & .sloy-home-book img+img{left:auto;right:0;top:2%;width:78%;transform:translateX(calc(8% + 20% * var(--flip,0))) rotate(calc(16deg - 37deg * var(--flip,0)));mix-blend-mode:multiply}
+  & .sloy-home-answers{grid-area:1/2/3/3;align-self:center}
+  & .sloy-home-answers details,& .sloy-home-answers details:first-child{border:0}
+  & .sloy-home-answers summary{font-size:clamp(22px,2vw,46px);letter-spacing:-.03em;padding:.8em 0}
+  & .sloy-home-answers summary::after{border-radius:50%;width:1.45em;height:1.45em;display:grid;place-items:center;flex-shrink:0;color:var(--jet);background:var(--lemon)}
+  & .sloy-home-answers details[open] summary::after{background:var(--red)}
+  & .sloy-home-answers p{margin:0 2.6em 1em 0}
+  & #sloy-home-request{isolation:isolate}
+  & #sloy-home-end{background:var(--lemon);color:var(--jet);padding:var(--space) var(--g) 28px;gap:clamp(22px,3vw,62px);position:relative}
+  & #sloy-home-end .sloy-home-footmain h2{max-width:16em;font-size:clamp(44px,5.3vw,108px)}
+  & #sloy-home-end .sloy-home-footmain p{font-size:clamp(16px,1.25vw,29px)}
+  & #sloy-home-end nav{padding:0;border:0;display:flex;margin:0;gap:1.5vw 4vw;justify-content:start}
+  & #sloy-home-end nav a:last-child{margin-left:auto}
+  & #sloy-home-end>p{text-align:center;font-size:clamp(14px,1.1vw,19px)}
+  & .sloy-home-press{width:100%;position:relative;isolation:isolate;padding:0 0 3vw}
+  & .sloy-home-panel{display:flex;gap:24px;align-items:center;padding:clamp(13px,1.65vw,38px) clamp(14px,2.42vw,52px);position:relative;z-index:2;border-radius:22px 22px 0 0;background:var(--blue);color:#fff;box-shadow:inset 0 3px #ffffff32,inset 0 -6px #11184235}
+  & .sloy-home-controls{display:flex;gap:12px;align-items:center}
+  & .sloy-home-controls button{border:0;padding:14px 22px;display:inline-flex;gap:12px;min-height:54px;background:var(--paper);color:var(--jet);font-size:clamp(16px,1.18vw,26px);border-radius:4px;box-shadow:0 4px #131e65;transition:transform .2s}
+  & .sloy-home-controls .sloy-home-again{background:var(--red)}
+  & .sloy-home-controls button:hover{text-decoration:none;transform:translateY(-2px)}
+  & .sloy-home-controls button:active{transform:translateY(3px);box-shadow:none}
+  & .sloy-home-controls button span{font:400 1.5em/.8 Arial}
+  & .sloy-home-counter{padding:.52em 1.2em;margin-left:auto;background:#111841;color:#ecf8ac;font:550 clamp(16px,1.25vw,28px)/1.28 "Courier New",monospace;letter-spacing:.02em;text-align:center;box-shadow:inset 1px 3px 6px #040725}
+  & .sloy-home-drums{display:flex;gap:.6vw}
+  & .sloy-home-drums>*{border-radius:100%;width:clamp(12px,1.45vw,28px);aspect-ratio:1;background:#0d215f;box-shadow:0 1.5px #ffffff37}
+  & .sloy-home-drums i{background:var(--red)}
+  & .sloy-home-drums i+i{background:var(--lemon);margin-right:.8vw}
+  & .sloy-home-slot{height:clamp(26px,3.3vw,62px);background:#071243;position:relative;z-index:1;display:flex;justify-content:space-between;border-radius:0 0 10px 10px}
+  & .sloy-home-slot:before,& .sloy-home-slot:after{content:"";width:5%;height:100%;background:#102f92}
+  & .sloy-home-press .sloy-home-stamp{margin:calc(clamp(26px,3.3vw,62px) * -.5) auto 0;width:86%;position:relative;z-index:2;overflow:visible;filter:drop-shadow(0 15px 10px #24190724)}
+  & .sloy-home-stamp:after{content:"";inset:0 0 auto;position:absolute;height:3.5vw;background:linear-gradient(#110d292e,transparent);pointer-events:none}
+  & .sloy-home-output{overflow:hidden;aspect-ratio:1440/660}
+  & .sloy-home-previous{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  & .sloy-home-output img{display:block;width:100%;height:100%;transform:translateY(calc(-100% + var(--feed,1)*100%))}
+  &.sloy-home-moving .sloy-home-drums i{animation:sloy-home-light 2.6s infinite steps(2,end)}
+  &.sloy-home-moving .sloy-home-drums i+i{animation-delay:1.3s}
+  &.sloy-home-moving .sloy-home-menu:hover{transform:rotate(-2deg)}
+  &.sloy-home-still .sloy-home-output img{transform:none}
+  @media(min-width:1700px){ & .sloy-home-yard .sloy-home-gate{width:100%;height:auto} }
+  @media(max-width:1100px){
+    & .sloy-home-calendar{transform:rotate(1deg)}
+    & .sloy-home-drums{display:none}
+    & #sloy-home-pickup>div:not(.sloy-home-yard){padding:8vw 3vw 5vw}
+    & #sloy-home-pickup .sloy-home-yard{display:block;width:100%}
+    & .sloy-home-hero .sloy-home-seal{width:8vw;bottom:5%;right:0}
+    & .sloy-home-top .sloy-home-menu{order:3}
+    & #sloy-home-faq{gap:16px 4vw}
+  }
+  @media(max-width:850px){
+    & .sloy-home-stage #sloy-home-layers{gap:22px;padding-top:78px}
+    & .sloy-home-stage #sloy-home-layers .sloy-home-explain{max-width:590px}
+    & .sloy-home-stage #sloy-home-estimate::before{background:var(--paper)}
+    & #sloy-home-date{grid-template-columns:1fr;gap:52px;padding:54px var(--g) 72px}
+    & .sloy-home-calendar{width:min(96%,560px);justify-self:center;padding:28px 25px}
+    & .sloy-home-rings{top:-40px}
+    & .sloy-home-when h2{font-size:var(--type-size)!important}
+    & .sloy-home-when{justify-items:start}
+    & #sloy-home-pickup{grid-template-columns:1fr;gap:30px}
+    & #sloy-home-pickup .sloy-home-yard{width:min(100%,580px)}
+    & #sloy-home-pickup>div:not(.sloy-home-yard){border-radius:50vw 50vw 0 0;padding:14vw var(--g) 50px}
+    & #sloy-home-faq{gap:20px;grid-template-columns:1fr;grid-template-rows:auto auto}
+    & #sloy-home-faq h2{max-width:74%;font-size:clamp(30px,7vw,52px)}
+    & #sloy-home-faq .sloy-home-book{grid-area:1/1;justify-self:end;width:23%;margin:0}
+    & #sloy-home-faq .sloy-home-answers{grid-area:2/1}
+    & .sloy-home-answers p{max-width:100%}
+    & #sloy-home-end nav{gap:16px 26px}
+    & .sloy-home-controls button{padding:12px 13px;font-size:15px}
+    & .sloy-home-counter{font-size:14px;padding:.5em .7em}
+  }
+  @media(max-width:680px){
+    & .sloy-home-top{min-height:66px;gap:10px}
+    & .sloy-home-top .sloy-home-fast{display:none}
+    & .sloy-home-stage .sloy-home-top .sloy-home-motion{margin-left:auto}
+    & .sloy-home-top .sloy-home-menu{padding:10px 13px;gap:12px;min-height:40px;font-size:15px}
+    & .sloy-home-top .sloy-home-menu i{width:17px;height:9px}
+    & .sloy-home-stage .sloy-home-top.sloy-home-away .sloy-home-menu{min-height:40px;width:42px;right:12px;top:12px;padding:0;gap:0}
+    & .sloy-home-top.sloy-home-away .sloy-home-menu span{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}
+    & .sloy-home-indexhead{gap:12px;position:sticky;top:0;background:var(--blue);padding-block:16px}
+    & .sloy-home-indexhead>span{font-size:11px}
+    & .sloy-home-indexhead .sloy-home-exit{min-height:40px;font-size:14px;gap:8px;padding:9px 14px}
+    & .sloy-home-indexbody{grid-template-columns:1fr;position:relative;display:flex;flex-direction:column;align-items:start;justify-content:center}
+    & #sloy-home-nav{position:relative;z-index:1;width:100%}
+    & #sloy-home-nav a{font-size:clamp(30px,min(9.4vw,6.35svh),60px);gap:14px;min-height:clamp(45px,8.1svh,85px)}
+    & .sloy-home-indexart{position:absolute;top:8%;right:6.6vw;pointer-events:none}
+    & .sloy-home-indexart p{display:none}
+    & .sloy-home-indexart .sloy-home-pile{width:min(16vw,9.5svh)}
+    & .sloy-home-stage :is(#sloy-home-file,#sloy-home-faq,#sloy-home-proof){padding-top:max(66px,12vw)}
+    & .sloy-home-stage .sloy-home-entry{position:relative;gap:8px;padding-top:15px}
+    & .sloy-home-entry p{max-width:none}
+    & .sloy-home-entry>div{gap:0 14px}
+    & .sloy-home-stage .sloy-home-entry>button{font-size:33px}
+    & .sloy-home-stage .sloy-home-explain h3{font-size:clamp(38px,10vw,56px)}
+    & .sloy-home-layer .sloy-home-formcost i{width:31px;height:31px}
+    & .sloy-home-layer .sloy-home-formcost span:last-child i{box-shadow:15.5px 0 var(--blue)}
+    & #sloy-home-estimate::before{height:2.5vw}
+    & .sloy-home-when label{width:100%}
+    & .sloy-home-calendar{padding:26px 18px 18px;width:98%;gap:16px}
+    & .sloy-home-calendar .sloy-home-days>div{flex-direction:row;align-items:center;justify-content:space-between}
+    & .sloy-home-calendar .sloy-home-days span{font-size:14px}
+    & .sloy-home-calendar .sloy-home-days strong{font-size:20px}
+    & .sloy-home-pagehead{font-size:15px}
+    & .sloy-home-bigday{gap:10px}
+    & .sloy-home-bigday span{font-size:20px}
+    & .sloy-home-bigday b{font-size:90px}
+    & .sloy-home-pen{inset:9% 0 0}
+    & .sloy-home-checks{gap:38px}
+    & .sloy-home-checks button.sloy-home-fragment{width:78%;margin:auto}
+    & .sloy-home-checks>div:nth-child(2){margin:0}
+    & .sloy-home-stage #sloy-home-pickup h2{font-size:clamp(28px,7.9vw,46px);max-width:12em}
+    & #sloy-home-pickup>div:not(.sloy-home-yard){padding-top:19vw}
+    & .sloy-home-stage .sloy-home-answers summary{font-size:clamp(19px,5.2vw,25px)}
+    & .sloy-home-answers p{margin-right:1em}
+    & #sloy-home-end .sloy-home-footmain h2{font-size:clamp(36px,9.2vw,58px)}
+    & #sloy-home-end nav{display:grid;grid-template-columns:1fr 1fr;gap:18px;font-size:15px}
+    & #sloy-home-end nav a:last-child{margin-left:0}
+    & .sloy-home-panel{border-radius:14px 14px 0 0;display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 12px 16px}
+    & .sloy-home-drums{display:flex;grid-area:1/1;gap:5px}
+    & .sloy-home-counter{grid-area:1/2;font-size:13px}
+    & .sloy-home-controls{grid-area:2/1/3/3;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    & .sloy-home-controls button{font-size:clamp(13px,3.5vw,17px);gap:5px;padding:8px 2px;min-height:46px}
+    & .sloy-home-controls button span{font-size:16px}
+    & .sloy-home-press .sloy-home-stamp{width:89%}
+    & #sloy-home-end .sloy-home-press{width:calc(100% + 16px);margin:0 -8px}
+  }
+  @media(max-width:370px){
+    & .sloy-home-controls button span,& .sloy-home-indexhead>span{display:none}
+    & #sloy-home-end nav{grid-template-columns:1fr}
+    & .sloy-home-indexhead button{font-size:14px}
+  }
+  & .sloy-home-lens{display:none}
+  @media(hover:hover) and (pointer:fine){
+    &.sloy-home-moving .sloy-home-lens{
+      display:block;position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .15s;
+      background-repeat:no-repeat;background-size:230% 230%;background-position:var(--x,50%) var(--y,50%);
+      clip-path:circle(clamp(60px,6.25vw,126px) at var(--x,50%) var(--y,50%))
+    }
+    & .sloy-home-lens:before{content:"";position:absolute;box-sizing:border-box;top:var(--y,50%);left:var(--x,50%);width:clamp(120px,12.5vw,252px);aspect-ratio:1;border-radius:100%;border:3px solid white;transform:translate(-50%,-50%)}
+    & .sloy-home-print:hover:not(:focus-visible) span{opacity:0}
+  }
+  & #sloy-home-estimate .sloy-home-tiers button{min-width:0;gap:3px;padding-block:12px 18px}
+  & .sloy-home-stack{display:block;width:70%;max-width:180px;flex-shrink:0;aspect-ratio:137/111;overflow:visible;isolation:isolate}
+  & .sloy-home-cover{transform-origin:30% 70%;transition:transform .4s cubic-bezier(.15,.85,.22,1)}
+  &.sloy-home-moving .sloy-home-tiers button:is(:focus-visible,:hover) .sloy-home-cover{transform:translateY(-14px) rotate(-6deg)}
+  & #sloy-home-result{position:relative;background:var(--cream);color:var(--jet);padding:clamp(20px,2.1vw,50px);width:100%;margin-top:15px;isolation:isolate}
+  & #sloy-home-result::after{content:"";height:10px;clip-path:var(--teeth);position:absolute;inset:100% 0 auto;transform:rotate(180deg) translateY(1px);background:inherit}
+  & #sloy-home-result>strong{font-size:clamp(26px,2.6vw,56px);color:var(--blue);text-transform:uppercase}
+  & #sloy-home-result>strong:focus{outline:none;box-shadow:none}
+  & #sloy-home-result .sloy-home-text{color:inherit}
+  &.sloy-home-moving #sloy-home-result:not([hidden]){animation:sloy-home-ticket .46s cubic-bezier(.19,.88,.24,1) both}
+  &.sloy-home-moving .sloy-home-lightbox[open] .sloy-home-pan{animation:sloy-home-unfold .48s cubic-bezier(.2,.76,.24,1)}
+  &.sloy-home-moving .sloy-home-lightbox[open]::backdrop{animation:sloy-home-fade .3s ease-out}
+  &.sloy-home-moving .sloy-home-index::backdrop{background:transparent}
+  &.sloy-home-still .sloy-home-menu:hover{transform:none}
+  & .sloy-home-top .sloy-home-menu:focus:not(:focus-visible){outline:none}
+  & .sloy-home-stage :is(.sloy-home-config,.sloy-home-write)>h3{overflow-wrap:anywhere}
+  @media(max-width:680px){
+    & .sloy-home-tiers .sloy-home-btn{font-size:14px}
+    & .sloy-home-stack{width:90%}
+    & .sloy-home-top.sloy-home-away .sloy-home-menu i{border-block-width:2px}
+  }
+  /* One sheet of white stock, with ink only on objects and at decision points. */
+  & .sloy-home-minimum svg{pointer-events:none;position:absolute;display:block;top:99%;left:0;width:100%;height:.2em;overflow:visible}
+  &.sloy-home-moving .sloy-home-minimum path{animation:sloy-home-pencil .72s .82s ease-out both;stroke-dasharray:1}
+  & .sloy-home-top.sloy-home-away .sloy-home-menu{outline:0}
+  & .sloy-home-stage .sloy-home-top.sloy-home-away .sloy-home-menu{background:#15151a;border:1px solid #ffffff50}
+  & .sloy-home-stage .sloy-home-top.sloy-home-away .sloy-home-menu:hover{background:var(--blue)}
+  & .sloy-home-top.sloy-home-away .sloy-home-menu:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+  & #sloy-home-prints{padding-bottom:clamp(60px,6vw,130px)}
+  & .sloy-home-choice{width:min(91vw,1570px)}
+  & .sloy-home-captions{margin:clamp(30px,3.25vw,64px) 0 clamp(9px,1vw,22px);align-items:center}
+  & .sloy-home-entry{gap:6px}
+  & .sloy-home-entry>button{width:100%}
+  & .sloy-home-entry>button:hover{color:var(--blue);text-decoration:none}
+  & .sloy-home-entry p+p{margin-top:7px}
+  & .sloy-home-entry>div button{min-height:38px}
+  & .sloy-home-entry>div button:hover{color:var(--blue);text-decoration-thickness:2px}
+  & .sloy-home-stage #sloy-home-layers{padding:clamp(60px,6vw,120px) var(--g) clamp(50px,4.5vw,96px);margin:0;background:white;clip-path:none;gap:20px 5%}
+  & .sloy-home-stage .sloy-home-explain h3{font-size:clamp(44px,5vw,104px);max-width:11em;line-height:1.03}
+  & .sloy-home-layer .sloy-home-formcost{padding:8px 0}
+  & .sloy-home-layer .sloy-home-artwork{gap:14px;align-self:center}
+  & .sloy-home-stage .sloy-home-artwork .sloy-home-compare{box-shadow:0 10px 30px #1c1b3717;outline:1px solid #211b1212}
+  & .sloy-home-stage .sloy-home-visual{position:relative}
+  & .sloy-home-artwork .sloy-home-visual:has(.sloy-home-compare)::before,
+  & .sloy-home-artwork .sloy-home-visual:has(.sloy-home-compare)::after{content:"";position:absolute;width:5px;height:5px;border:1px solid var(--jet);border-radius:50%;outline:1.5px solid var(--jet);outline-offset:3px;box-sizing:border-box}
+  & .sloy-home-artwork .sloy-home-visual:before{left:-13px;top:-13px}
+  & .sloy-home-artwork .sloy-home-visual:after{right:-13px;bottom:-13px}
+  & .sloy-home-layer .sloy-home-arttabs button{font-weight:620}
+  & .sloy-home-slider input{accent-color:var(--blue)}
+  & .sloy-home-stage #sloy-home-layers .sloy-home-action{background:var(--blue)}
+  & .sloy-home-stage #sloy-home-estimate{background:white;align-items:center;gap:2vw;padding:2.3vw var(--g) 3.4vw;grid-template-columns:1fr 1.09fr}
+  & .sloy-home-stage #sloy-home-estimate::before{display:none}
+  & .sloy-home-stage #sloy-home-estimate .sloy-home-config{background:none;padding:0 2.5vw 0 0;gap:14px}
+  & .sloy-home-stage #sloy-home-estimate .sloy-home-config h3{font-size:clamp(46px,4.48vw,103px);max-width:12.4em;text-wrap:pretty;line-height:1.04}
+  & #sloy-home-estimate .sloy-home-fields{gap:16px}
+  & .sloy-home-stage .sloy-home-estimate .sloy-home-bill{position:relative;background:var(--red);gap:18px;padding:clamp(30px,3.3vw,78px);margin-block:16px}
+  & .sloy-home-stage .sloy-home-bill:before,& .sloy-home-stage .sloy-home-bill:after{content:"";position:absolute;left:0;top:1px;height:clamp(7px,.72vw,16px);width:100%;background:inherit;pointer-events:none;clip-path:var(--teeth);transform:translateY(-100%)}
+  & .sloy-home-stage .sloy-home-bill:after{top:auto;bottom:1px;transform:translateY(100%) rotate(180deg)}
+  & #sloy-home-estimate .sloy-home-tiers button{padding-block:4px 12px;gap:1px}
+  & #sloy-home-estimate .sloy-home-tiers svg{max-width:154px;width:64%}
+  & .sloy-home-breakdown .sloy-home-totals{margin-top:16px}
+  & #sloy-home-estimate .sloy-home-fields label:has(#sloy-home-qty) input{margin-top:8px}
+  & #sloy-home-estimate .sloy-home-btn[aria-pressed=true]{border-color:transparent}
+  & #sloy-home-estimate .sloy-home-alternatives input{accent-color:var(--blue)}
+  & #sloy-home-date{position:relative;gap:6vw;padding-block:clamp(40px,3.8vw,94px) clamp(44px,3.6vw,86px)}
+  & .sloy-home-stage #sloy-home-date .sloy-home-when h2{font-size:clamp(44px,5.2vw,110px)!important;line-height:1.04}
+  & #sloy-home-date .sloy-home-when{gap:18px}
+  & #sloy-home-date .sloy-home-calendar{gap:14px;margin-right:1.5vw;padding:clamp(26px,2.5vw,52px);background:#ffefcc}
+  & .sloy-home-bigday b{font-size:clamp(84px,9.45vw,208px)}
+  & #sloy-home-date .sloy-home-bigday{margin-block:18px}
+  & #sloy-home-date .sloy-home-days>div{padding-block:7px}
+  & #sloy-home-date .sloy-home-days strong{font-size:clamp(21px,1.79vw,40px)}
+  & .sloy-home-accent{color:var(--blue)}
+  & #sloy-home-proof{display:grid;grid-template-columns:1.1fr 1fr;gap:12px 6vw;align-items:center;padding-block:clamp(46px,4.3vw,96px) clamp(60px,6.5vw,140px)}
+  & #sloy-home-proof .sloy-home-introline{display:contents}
+  & #sloy-home-proof h2{grid-area:1/1/3/2;font-size:clamp(44px,4.6vw,104px);line-height:1.055;text-wrap:pretty}
+  & #sloy-home-proof .sloy-home-introline>p{grid-area:1/2;align-self:end}
+  & #sloy-home-proof>p{grid-area:2/2;margin:0;align-self:start;font-size:clamp(17px,1.3vw,25px);text-align:left;color:#ffefcc;max-width:50ch;justify-self:start;font-weight:550;line-height:1.38}
+  & #sloy-home-proof .sloy-home-checks{grid-area:3/1/4/-1;margin-top:2.5vw;gap:2vw}
+  & #sloy-home-proof .sloy-home-checks>div{margin:0}
+  & #sloy-home-proof .sloy-home-fragment{aspect-ratio:1.45;position:relative;border-radius:0;background:var(--paper)}
+  & #sloy-home-proof .sloy-home-fragment img{left:0;top:-98%;width:237%;transform-origin:20% 26%}
+  & #sloy-home-proof .sloy-home-checks>div:nth-child(2) img{width:154%;left:-27%;top:-78%;transform-origin:50% 40%}
+  & #sloy-home-proof .sloy-home-checks>div:nth-child(3) img{width:156%;top:-58%;left:-35%;transform-origin:52% 33%}
+  & #sloy-home-proof .sloy-home-fragment span{left:auto;right:14px;top:auto;bottom:14px;width:42px;height:42px;font-size:26px;transform:none;background:white;color:var(--jet);opacity:1}
+  & #sloy-home-proof .sloy-home-fragment:hover span{background:var(--jet);color:white}
+  & #sloy-home-proof .sloy-home-checks>div:first-child .sloy-home-fragment{border-radius:0 0 38% 0}
+  & #sloy-home-proof .sloy-home-checks>div:nth-child(2) .sloy-home-fragment{border-radius:50% 50% 0 0 / 70% 70% 0 0}
+  & #sloy-home-proof .sloy-home-checks>div:nth-child(3) .sloy-home-fragment{border-radius:0 0 0 38%}
+  & #sloy-home-proof .sloy-home-checks>div:first-child .sloy-home-fragment span{right:auto;left:14px}
+  & #sloy-home-proof .sloy-home-checks h3{margin:18px 0 8px;letter-spacing:-.03em}
+  & #sloy-home-proof .sloy-home-checks p{max-width:39ch}
+  & #sloy-home-pickup>div:not(.sloy-home-yard){background:white;padding:6vw 4vw 3vw;gap:14px}
+  & .sloy-home-stage #sloy-home-pickup h2{font-size:clamp(32px,3.55vw,82px)}
+  & .sloy-home-stage #sloy-home-pickup strong{margin:0}
+  & #sloy-home-faq{padding-block:clamp(56px,5.3vw,132px);gap:2vw 5vw}
+  & #sloy-home-faq .sloy-home-book{width:67%}
+  & .sloy-home-answers summary{padding-block:.47em}
+  & .sloy-home-answers p{margin-bottom:.55em}
+  & .sloy-home-answers details+details{margin-top:1.4em}
+  & .sloy-home-stage #sloy-home-request .sloy-home-write,& .sloy-home-stage #sloy-home-request .sloy-home-review{padding-block:clamp(42px,4vw,100px);gap:17px}
+  & .sloy-home-stage #sloy-home-request .sloy-home-write h3{font-size:clamp(42px,4.23vw,90px);line-height:1.065;text-wrap:pretty}
+  & #sloy-home-request .sloy-home-summary{position:relative}
+  & #sloy-home-request .sloy-home-stack{position:absolute;right:0;top:0;width:19%;max-width:142px;transform:rotate(-7deg)}
+  & #sloy-home-request .sloy-home-summary>strong{font-size:clamp(43px,4.4vw,92px);line-height:1}
+  & #sloy-home-request .sloy-home-summary>p:first-of-type{margin:10px 22% 18px 0}
+  & .sloy-home-stage #sloy-home-end{background:#fff;padding-block:clamp(40px,4.3vw,96px) 24px;gap:clamp(22px,2vw,48px)}
+  & #sloy-home-end .sloy-home-press{padding-bottom:1.4vw}
+  & #sloy-home-end .sloy-home-output{background:#fffdf7}
+  & #sloy-home-end .sloy-home-footmain h2{line-height:1.04;max-width:15em}
+  & #sloy-home-end .sloy-home-back:hover{background:var(--jet)}
+  & #sloy-home-end nav a:hover{color:var(--blue)}
+  & #sloy-home-end .sloy-home-stamp{filter:drop-shadow(0 12px 20px #24190716)}
+  & #sloy-home-end .sloy-home-output{background:transparent}
+  /* The calendar and the colour separations sit on one white worktable. */
+  & .sloy-home-thread{height:0;position:relative;isolation:isolate;z-index:2;pointer-events:none}
+  & .sloy-home-thread svg{position:absolute;width:37%;left:33%;height:min(13vw,200px);top:max(-6.4vw,-98px);overflow:visible;stroke:var(--red);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;fill:none;mix-blend-mode:multiply}
+  & .sloy-home-thread path{stroke-dasharray:1;stroke-dashoffset:var(--lead-in,0)}
+  & #sloy-home-file{
+    position:relative;background:white;border:none;display:grid;
+    padding:clamp(64px,5vw,105px) var(--g) clamp(94px,8vw,145px);
+    grid-template-columns:43fr 51fr;grid-template-areas:"plates text" "plates options" "plates go";
+    align-items:start;gap:clamp(15px,1.45vw,30px) 5vw
+  }
+  & #sloy-home-file .sloy-home-introline{display:grid;grid-template-columns:1fr;grid-area:text;text-align:left;gap:16px}
+  & #sloy-home-file h2{max-width:15em;font-size:clamp(44px,3.65vw,83px);line-height:1.04}
+  & #sloy-home-file .sloy-home-introline strong{display:block;margin-top:16px;font-size:clamp(14px,1vw,19px)}
+  & #sloy-home-file .sloy-home-introline p{max-width:62ch}
+  & .sloy-home-desk{grid-area:plates;display:grid;grid-template-columns:1fr;width:100%;gap:clamp(24px,2vw,44px);align-self:center}
+  & .sloy-home-desk .sloy-home-separations{--split:0;--mono:0;display:grid;place-items:center;position:relative;isolation:isolate;width:100%;padding:0;border:0;aspect-ratio:1.18;touch-action:manipulation;background:none;cursor:pointer}
+  & .sloy-home-separations:focus-visible{outline-offset:10px}
+  & .sloy-home-plate{position:absolute;width:calc(59% - 11% * var(--split));aspect-ratio:210/297;padding:2.5%;background:#fffdf8;transform:translate(calc(var(--split) * -43%),calc(var(--split)*-4%)) rotate(calc(var(--split)*-8deg - 2deg));box-shadow:0 4px 14px #25160612,0 16px 48px #2d1c0a16;outline:1px solid #0f0f1710}
+  & .sloy-home-plate img{width:100%;height:100%;object-fit:contain;filter:brightness(calc(1 - var(--mono)))}
+  & .sloy-home-plate+.sloy-home-plate{transform:translate(calc(var(--split)*45%),calc(var(--split)*6%)) rotate(calc(var(--split)*11deg - 2deg));background:#fff;mix-blend-mode:multiply}
+  & .sloy-home-plate>span{position:absolute;left:5%;bottom:103%;font-size:clamp(15px,1vw,22px);display:flex;gap:8px;align-items:center;opacity:var(--split);color:var(--jet)}
+  & .sloy-home-plate+.sloy-home-plate>span{left:auto;right:4%}
+  & .sloy-home-plate>span::before{content:"";width:1em;height:1em;border-radius:100%;background:var(--blue)}
+  & .sloy-home-plate+.sloy-home-plate>span::before{background:var(--red)}
+  & .sloy-home-separations[data-sloy-home-set] .sloy-home-plate{transition:transform .74s cubic-bezier(.19,.83,.18,1),width .74s cubic-bezier(.19,.83,.18,1)}
+  & .sloy-home-plate img,& .sloy-home-plate>span{transition:opacity .42s,filter .55s}
+  & .sloy-home-desk figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin:0 auto;max-width:100%;width:min(100%,490px)}
+  & .sloy-home-plateviews{display:flex}
+  & .sloy-home-plateviews button{padding:9px 14px;font-size:clamp(15px,1.04vw,20px);min-height:42px;border:0;background:#f3f2ed}
+  & .sloy-home-plateviews button[aria-pressed=true]{background:var(--blue);color:white}
+  & .sloy-home-desk .sloy-home-pdf{font-size:clamp(15px,1.04vw,20px);padding:0;min-height:40px;gap:9px;border:0;text-decoration:underline;text-underline-offset:4px}
+  & .sloy-home-pdf span{display:block;font-size:21px}
+  & .sloy-home-formats{grid-area:options;display:grid;grid-template-columns:1fr;gap:clamp(15px,1.45vw,28px);width:100%}
+  & .sloy-home-formats>div{display:block;padding:0;border:none;text-align:left}
+  & .sloy-home-formats button{font:620 clamp(26px,2.26vw,46px)/1.08 var(--font);min-height:40px;text-transform:uppercase;gap:14px}
+  & .sloy-home-formats button:before{width:24px;height:24px;border-color:var(--blue)}
+  & .sloy-home-formats p{max-width:66ch;line-height:1.38;margin:6px 0 0 38px;font-size:clamp(16px,1.08vw,23px)}
+  & .sloy-home-formats p:last-child{font-weight:630}
+  & .sloy-home-formats>div:has(button[aria-pressed=true]) p:last-child{color:var(--blue)}
+  & #sloy-home-file .sloy-home-filenote{grid-area:go;gap:12px 30px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;margin:0;padding:0;border:0;font-size:clamp(14px,1vw,20px)}
+  & .sloy-home-filenote output{flex:1 1 28ch}
+  & .sloy-home-filenote a{color:var(--blue);font-weight:650}
+  @media(min-width:851px) and (max-width:1080px){
+    & .sloy-home-desk figcaption{justify-content:center}
+    & .sloy-home-desk{position:sticky;top:14vh;align-self:start;margin-top:54px}
+    & #sloy-home-file{grid-template-columns:39fr 55fr}
+  }
+  @media(max-width:850px){
+    & .sloy-home-thread{display:none}
+    & .sloy-home-stage #sloy-home-file{display:grid;grid-template-columns:1fr;grid-template-areas:"text" "plates" "options" "go";gap:24px;padding:52px var(--g) 76px}
+    & .sloy-home-stage #sloy-home-file h2{font-size:var(--type-size);max-width:20em}
+    & .sloy-home-desk{grid-template-columns:1fr 1fr;align-items:center;gap:7%;margin-block:14px}
+    & .sloy-home-desk figcaption{display:flex;flex-direction:column;gap:10px}
+    & .sloy-home-desk .sloy-home-separations{max-width:330px;justify-self:center}
+    & .sloy-home-plate>span{font-size:12px;gap:5px}
+    & .sloy-home-formats p{margin-top:7px;margin-left:33px;max-width:none}
+    & .sloy-home-formats button{gap:11px}
+    & .sloy-home-formats button:before{width:22px;height:22px}
+    & .sloy-home-desk .sloy-home-plateviews button{font-size:14px;padding-inline:10px}
+    & .sloy-home-formats{gap:24px}
+  }
+  @media(max-width:560px){
+    & .sloy-home-stage #sloy-home-file{padding-top:54px;gap:18px}
+    & #sloy-home-file .sloy-home-introline{gap:12px}
+    & .sloy-home-desk{grid-template-columns:1fr;gap:12px;margin-block:12px 0}
+    & .sloy-home-desk .sloy-home-separations{width:min(74%,252px)}
+    & .sloy-home-desk figcaption{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:5px 14px}
+    & .sloy-home-plate>span{font-size:11px}
+    & .sloy-home-desk .sloy-home-pdf,& .sloy-home-desk .sloy-home-plateviews button{font-size:14px;gap:4px}
+    & .sloy-home-desk .sloy-home-pdf span{font-size:15px}
+    & .sloy-home-desk .sloy-home-plateviews button{padding-inline:8px}
+    & .sloy-home-formats button{font-size:clamp(22px,6.6vw,31px)}
+    & .sloy-home-formats p{margin:6px 0 0}
+    & .sloy-home-formats{gap:18px}
+  }
+  @media(max-width:1120px){
+    & .sloy-home-stage #sloy-home-estimate .sloy-home-config{padding-right:0}
+    & .sloy-home-stage #sloy-home-estimate{gap:3.5vw}
+    & #sloy-home-request .sloy-home-stack{width:20%}
+  }
+  @media(min-width:681px) and (max-width:850px){
+    & .sloy-home-stage .sloy-home-hero h1{font-size:min(8.7vw,8.4svh);line-height:1}
+    & .sloy-home-hero{padding:4svh 0 6svh}
+    & .sloy-home-layer .sloy-home-artwork{width:min(83%,558px);margin:auto}
+    & .sloy-home-info{gap:2.4vw}
+    & .sloy-home-entry>button{font-size:clamp(21px,3vw,27px)}
+  }
+  @media(max-width:850px){
+    & .sloy-home-stage #sloy-home-estimate{grid-template-columns:minmax(0,1fr);gap:22px;padding:58px var(--g) 24px}
+    & #sloy-home-estimate .sloy-home-bill{padding:26px var(--g);margin-inline:calc(-1 * var(--g))}
+    & .sloy-home-stage #sloy-home-estimate .sloy-home-config{padding:0}
+    & .sloy-home-stage #sloy-home-estimate .sloy-home-config h3{font-size:clamp(35px,7.6vw,62px);max-width:18em}
+    & #sloy-home-estimate .sloy-home-tiers svg{width:79%;max-width:120px}
+    & .sloy-home-stage #sloy-home-date .sloy-home-when h2{font-size:var(--type-size)!important}
+    & .sloy-home-stage #sloy-home-date{grid-template-columns:1fr;gap:42px;padding:48px var(--g) 28px}
+    & #sloy-home-date .sloy-home-calendar{margin:0;width:min(95%,534px)}
+    & .sloy-home-stage #sloy-home-proof{grid-template-columns:1fr;gap:16px;padding-block:55px 48px}
+    & #sloy-home-proof h2,& #sloy-home-proof .sloy-home-introline>p,& #sloy-home-proof>p,& #sloy-home-proof .sloy-home-checks{grid-area:auto}
+    & #sloy-home-proof h2{font-size:var(--type-size)}
+    & #sloy-home-proof .sloy-home-checks{margin-block:8px}
+    & #sloy-home-proof .sloy-home-checks h3{font-size:23px}
+    & #sloy-home-proof .sloy-home-fragment span{width:32px;height:32px;font-size:20px}
+    & #sloy-home-proof>p{font-size:18px}
+    & #sloy-home-pickup>div:not(.sloy-home-yard){padding:14vw var(--g) 24px}
+    & .sloy-home-stage #sloy-home-pickup h2{font-size:clamp(32px,6vw,55px)}
+    & .sloy-home-stage #sloy-home-faq{gap:16px}
+    & .sloy-home-stage #sloy-home-faq .sloy-home-book{width:21%}
+    & .sloy-home-answers details+details{margin-top:15px}
+    & .sloy-home-stage #sloy-home-request .sloy-home-write h3{font-size:var(--type-size)}
+    & #sloy-home-request .sloy-home-summary>strong{font-size:clamp(40px,8vw,60px)}
+    & #sloy-home-request .sloy-home-stack{width:19%;max-width:105px}
+    & #sloy-home-request .sloy-home-summary>p:first-of-type{margin-right:18%}
+  }
+  @media(max-width:680px){
+    & .sloy-home-stage #sloy-home-prints .sloy-home-captions h2{font-size:var(--type-size)}
+    & .sloy-home-choice{width:calc(100% - 2 * var(--g))}
+    & .sloy-home-choice .sloy-home-info{gap:10px}
+    & .sloy-home-choice .sloy-home-entry{padding-top:9px}
+    & .sloy-home-entry>div button{min-height:40px}
+    & .sloy-home-stage #sloy-home-layers{padding-block:50px 6px;gap:18px}
+    & .sloy-home-stage .sloy-home-explain h3{font-size:clamp(36px,9.2vw,60px);max-width:15em}
+    & .sloy-home-stage #sloy-home-estimate .sloy-home-config{gap:16px}
+    & #sloy-home-estimate .sloy-home-alternatives label{min-height:38px}
+    & #sloy-home-estimate .sloy-home-fields{gap:12px}
+    & #sloy-home-estimate .sloy-home-presets button{font-size:14px;padding:9px}
+    & .sloy-home-stage .sloy-home-estimate .sloy-home-bill{padding:24px var(--g);gap:16px}
+    & #sloy-home-estimate .sloy-home-bill p{font-size:15px}
+    & #sloy-home-estimate .sloy-home-tiers b{font-size:23px}
+    & #sloy-home-date .sloy-home-calendar{width:96%;gap:12px;padding:24px 15px 18px}
+    & #sloy-home-date .sloy-home-days strong{font-size:19px}
+    & #sloy-home-date .sloy-home-when{gap:13px}
+    & #sloy-home-date .sloy-home-when label{margin-top:4px}
+    & #sloy-home-date .sloy-home-bigday{margin:10px 0}
+    & #sloy-home-proof .sloy-home-checks{grid-template-columns:1fr;gap:24px}
+    & #sloy-home-proof .sloy-home-checks>div{display:grid;grid-template-columns:28% 1fr;gap:6px 16px}
+    & #sloy-home-proof .sloy-home-checks .sloy-home-fragment{grid-area:1/1/3/2;align-self:center;width:100%;aspect-ratio:1}
+    & #sloy-home-proof .sloy-home-checks h3{margin:0;font-size:clamp(21px,5vw,28px)}
+    & #sloy-home-proof .sloy-home-checks p{font-size:15px;line-height:1.38;max-width:none}
+    & #sloy-home-proof .sloy-home-checks>div:first-child img{top:-66%}
+    & #sloy-home-proof .sloy-home-checks>div:nth-child(2) img{top:-48%}
+    & #sloy-home-proof .sloy-home-checks>div:nth-child(3) img{top:-40%}
+    & #sloy-home-proof .sloy-home-checks .sloy-home-fragment span{width:25px;height:25px;font-size:16px;right:4px;bottom:4px}
+    & #sloy-home-proof .sloy-home-checks>div:first-child .sloy-home-fragment span{left:5px}
+    & .sloy-home-stage #sloy-home-pickup>div:not(.sloy-home-yard){padding:19vw var(--g) 18px}
+    & .sloy-home-stage #sloy-home-pickup h2{font-size:clamp(28px,7.9vw,48px)}
+    & .sloy-home-stage #sloy-home-request .sloy-home-write{padding-block:60px 30px}
+    & .sloy-home-stage #sloy-home-request .sloy-home-review{padding-block:36px 40px}
+    & .sloy-home-stage #sloy-home-end .sloy-home-footmain h2{font-size:var(--type-size);max-width:9.3em}
+  }
+  @media(min-width:390px) and (max-width:680px){
+    & .sloy-home-stage #sloy-home-estimate .sloy-home-fields{grid-template-columns:1.05fr 1fr}
+    & #sloy-home-estimate .sloy-home-fields legend,& #sloy-home-estimate .sloy-home-fields label{font-size:14px}
+    & #sloy-home-estimate .sloy-home-fields label:has(#sloy-home-qty){text-wrap:balance}
+    & #sloy-home-estimate .sloy-home-alternatives label{gap:5px}
+    & #sloy-home-estimate .sloy-home-alternatives input{flex-shrink:0}
+  }
+  /* Ink is the third subject, after the headline and the full size series. */
+  & .sloy-home-stage #sloy-home-layers{
+    grid-template-areas:"title title title" "inks art how";
+    grid-template-columns:minmax(0,1fr) minmax(0,2.05fr) minmax(0,1fr);
+    gap:clamp(20px,1.8vw,48px) 3.5vw;
+    padding-block:clamp(40px,3.7vw,82px) clamp(36px,3vw,68px)
+  }
+  & #sloy-home-prints{padding-bottom:3.6vw}
+  & .sloy-home-stage #sloy-home-layers .sloy-home-subject{grid-area:title;justify-self:stretch;display:block;max-width:none;width:100%}
+  & .sloy-home-stage #sloy-home-layers h3{width:100%;max-width:none;display:flex;align-items:center;justify-content:space-between;gap:.12em;white-space:nowrap;font-size:min(5.42vw,138px);letter-spacing:-.041em;line-height:1}
+  & #sloy-home-layers h3[data-sloy-home-single]{color:var(--blue)}
+  & .sloy-home-merge{display:inline-block;flex-shrink:0;position:relative;height:1.12em;width:1.85em;isolation:isolate;pointer-events:none}
+  & .sloy-home-merge i{height:100%;aspect-ratio:1;border-radius:100%;position:absolute;top:0;left:50%;background:var(--blue);transform:translate(calc(-79% - var(--gap,0)*20vw),calc(var(--gap,0)*.97em));mix-blend-mode:multiply}
+  & .sloy-home-merge i+i{background:var(--red);transform:translate(calc(-21% + var(--gap,0)*20vw),calc(var(--gap,0)*.97em))}
+  & [data-sloy-home-single] .sloy-home-merge i{transform:translateX(-50%)}
+  & [data-sloy-home-single] .sloy-home-merge i+i{display:none}
+  & .sloy-home-visual .sloy-home-compare{width:100%}
+  & .sloy-home-visual .sloy-home-pass{margin:auto}
+  & .sloy-home-inktable{display:grid;grid-area:inks;align-self:center;gap:24px}
+  & .sloy-home-inktable .sloy-home-question{display:block;font-size:clamp(21px,1.72vw,36px);font-weight:680;line-height:1.13;letter-spacing:-.035em;max-width:18em}
+  & .sloy-home-inktable p,& #sloy-home-layers .sloy-home-how p.sloy-home-process{font-size:clamp(17px,1.18vw,25px);line-height:1.38;text-wrap:pretty}
+  & #sloy-home-layers .sloy-home-how{align-self:center;gap:20px}
+  & #sloy-home-layers .sloy-home-artwork{width:100%;max-width:840px;justify-self:center;gap:14px}
+  & #sloy-home-layers .sloy-home-arttabs{justify-content:center;gap:2vw;margin-bottom:.5em}
+  & #sloy-home-layers .sloy-home-inks{width:100%}
+  & #sloy-home-layers .sloy-home-inks button{flex:1 1 26%;padding-inline:5px}
+  & #sloy-home-layers .sloy-home-status{max-width:51ch;min-height:2.56em}
+  & #sloy-home-layers .sloy-home-formcost{display:grid;gap:18px}
+  & #sloy-home-layers .sloy-home-formcost span{display:grid;grid-template-columns:min(4.6vw,99px) auto;grid-template-rows:auto auto;gap:4px 12px;font-size:clamp(15px,1.1vw,23px);align-items:center}
+  & #sloy-home-layers .sloy-home-formcost b{font:600 clamp(23px,1.95vw,40px)/1 var(--font);letter-spacing:-.03em}
+  & #sloy-home-layers .sloy-home-formcost i{grid-area:1/1/3/2;align-self:center;margin:0;box-shadow:none;position:relative;width:clamp(29px,3.05vw,66px);height:auto;aspect-ratio:1}
+  & #sloy-home-layers .sloy-home-formcost span:last-child i::before{content:"";position:absolute;inset:0;background:var(--blue);border-radius:50%;transform:translateX(50%);mix-blend-mode:multiply}
+  & #sloy-home-layers .sloy-home-formcost i::after{display:none}
+  & #sloy-home-layers .sloy-home-formcost span:last-child i{isolation:isolate}
+  @media(min-width:851px) and (max-width:1120px){
+    & .sloy-home-stage #sloy-home-layers{grid-template-columns:1fr 1.48fr;grid-template-areas:"title title" "inks art" "how art";padding-block:54px}
+    & #sloy-home-layers .sloy-home-inktable{gap:8px}
+    & #sloy-home-layers .sloy-home-arttabs{margin-bottom:.25em}
+    & #sloy-home-layers .sloy-home-formcost{gap:12px}
+    & #sloy-home-layers .sloy-home-inktable{align-self:end}
+    & #sloy-home-layers .sloy-home-how{align-self:start;gap:12px}
+  }
+  @media(max-width:850px){
+    & .sloy-home-stage #sloy-home-layers{grid-template-columns:1fr;grid-template-areas:"title" "tabs" "inks";gap:16px;padding-block:48px 8px;max-width:674px;margin:auto}
+    & .sloy-home-stage #sloy-home-layers .sloy-home-artwork{display:contents}
+    & #sloy-home-layers .sloy-home-arttabs{grid-area:tabs;gap:18px;justify-content:flex-start;margin:0}
+    & .sloy-home-stage #sloy-home-layers h3{flex-wrap:wrap;gap:.04em .27em;justify-content:flex-start;white-space:normal;font-size:clamp(31px,9.1vw,66px)}
+    & .sloy-home-merge{height:.98em;width:1.65em}
+    & #sloy-home-layers .sloy-home-merge i{transform:translateX(calc(-79% - var(--gap,0)*9vw))}
+    & #sloy-home-layers .sloy-home-merge i+i{transform:translateX(calc(-21% + var(--gap,0)*9vw))}
+    & #sloy-home-layers .sloy-home-inktable{gap:10px}
+    & #sloy-home-layers .sloy-home-question{max-width:none;font-size:18px}
+    & #sloy-home-layers .sloy-home-inktable p,& #sloy-home-layers .sloy-home-how p.sloy-home-process{font-size:16px}
+    & #sloy-home-layers .sloy-home-formcost{grid-template-columns:1fr 1fr 1fr;gap:9px;margin-bottom:4px}
+    & #sloy-home-layers .sloy-home-formcost span{display:flex;font-size:14px;align-items:flex-start;gap:6px}
+    & #sloy-home-layers .sloy-home-formcost i{align-self:start;width:30px;flex-shrink:0}
+    & #sloy-home-layers .sloy-home-formcost b{font-size:21px}
+    & #sloy-home-layers .sloy-home-how{grid-area:auto;width:100%;max-width:none;gap:14px}
+    & #sloy-home-layers .sloy-home-status{margin:auto}
+    & #sloy-home-layers .sloy-home-visual{grid-area:auto;display:flex;justify-content:center}
+    & #sloy-home-layers .sloy-home-inks button{font-size:clamp(12px,3.46vw,16px)}
+    & #sloy-home-prints{padding-bottom:26px}
+  }
+  & .sloy-home-stage .sloy-home-top.sloy-home-away .sloy-home-menu{min-height:44px;top:12px;right:14px;padding:9px 13px;font-size:15px;gap:12px}
+  & .sloy-home-stage .sloy-home-top.sloy-home-away .sloy-home-menu i{width:19px;height:9px}
+  & #sloy-home-faq .sloy-home-answers p{font-size:clamp(16px,1.1vw,22px);max-width:62ch;line-height:1.4}
+  & #sloy-home-faq .sloy-home-answers summary{font-size:clamp(22px,1.84vw,40px)}
+  & #sloy-home-faq .sloy-home-answers details+details{margin-top:1em}
+  & .sloy-home-stage #sloy-home-end .sloy-home-output{background:none}
+  @media(min-width:851px){
+    & .sloy-home-stage #sloy-home-layers{padding-top:clamp(69px,4.7vw,120px)}
+    & #sloy-home-file .sloy-home-introline h2{line-height:1.065}
+  }
+  @media(max-width:850px){
+    & .sloy-home-stage .sloy-home-top.sloy-home-away .sloy-home-menu{padding:0;min-height:42px;gap:0;width:42px}
+    & .sloy-home-top.sloy-home-away .sloy-home-menu span{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}
+    & #sloy-home-faq .sloy-home-answers summary{font-size:clamp(20px,5vw,26px)}
+    & #sloy-home-layers .sloy-home-merge i{transform:translateX(calc(-79% - var(--gap,0)*5vw))}
+  }
+  @media(max-width:680px){
+    & #sloy-home-layers h3 span:last-child{flex-basis:100%}
+    & .sloy-home-stage #sloy-home-layers{padding-top:60px}
+    & .sloy-home-stage #sloy-home-layers .sloy-home-arttabs button{min-height:42px}
+    & .sloy-home-controls button{font-size:14px}
+  }
+  @media(prefers-reduced-motion:reduce){ & .sloy-home-calendar{transform:none} }
+}
+@keyframes sloy-home-ticket{from{transform:translateY(-18px) rotate(-1deg);clip-path:inset(0 0 95%)}to{transform:none;clip-path:inset(0 0 -15px)}}
+@keyframes sloy-home-unfold{from{clip-path:inset(44% 39%);opacity:.25}to{clip-path:inset(0);opacity:1}}
+@keyframes sloy-home-fade{from{opacity:0}to{opacity:1}}
+@keyframes sloy-home-light{50%{background:#fff}}
+@keyframes sloy-home-pencil{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}

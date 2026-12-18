@@ -1,0 +1,134 @@
+.sloy-home-board.sloy-home-ab[data-sloy-home-page] {
+  --dark:#15151a;--sky:#153db7;--red:#ff5729;
+  & .sloy-home-stage{--type-size:clamp(42px,4.55vw,92px);--space:clamp(54px,6.3vw,128px);--wide:clamp(20px,3.8vw,90px)}
+  & .sloy-home-top{position:relative;z-index:5}
+  & .sloy-home-top nav{margin-right:0;gap:clamp(16px,2.05vw,38px);font-size:clamp(15px,1.09vw,22px)}
+  & .sloy-home-top nav a:last-child{color:#fff;background:#15151a;padding:13px 18px;line-height:1.24}
+  & .sloy-home-menu{display:none}
+  & .sloy-home-stage :is(.sloy-home-unit h2,.sloy-home-captions h2,.sloy-home-write h3,.sloy-home-config h3,.sloy-home-explain h3,.sloy-home-footmain h2){
+    font:650 var(--type-size)/1.09 var(--font);text-transform:uppercase;letter-spacing:-.033em;text-wrap:balance
+  }
+  & .sloy-home-unit{padding:var(--space) var(--pad);display:grid;gap:var(--wide);background:#fff;color:var(--dark)}
+  & .sloy-home-unit p{font-size:clamp(17px,1.21vw,24px);line-height:1.45;max-width:53ch;text-wrap:pretty}
+  & .sloy-home-unit strong{font-weight:650;letter-spacing:-.03em}
+  & .sloy-home-unit .sloy-home-link{font-size:clamp(17px,1.15vw,24px);display:inline-flex;gap:16px;font-weight:620}
+  & .sloy-home-introline{display:grid;grid-template-columns:1.35fr 1fr;gap:var(--wide);align-items:end}
+  & #sloy-home-estimate{border-top:1px solid #161616}
+  & :is(.sloy-home-estimate,.sloy-home-request) :is(.sloy-home-config,.sloy-home-bill,.sloy-home-write,.sloy-home-review){padding-block:clamp(48px,5.3vw,124px)}
+  & .sloy-home-estimate .sloy-home-rate-example{font-size:15px;margin-top:-7px;max-width:58ch}
+  & .sloy-home-alternatives{display:grid;align-content:start;border:0;padding:0;gap:4px}
+  & .sloy-home-alternatives legend{padding:0 0 6px;font-size:15px;font-weight:650}
+  & .sloy-home-alternatives label{display:flex;align-items:center;gap:9px;font-weight:490;font-size:16px;cursor:pointer;min-height:32px}
+  & .sloy-home-alternatives input[type=radio]{margin:0;width:20px;height:20px;accent-color:var(--dark)}
+  & .sloy-home-alternatives label:has(:checked){font-weight:640}
+  & .sloy-home-fields{gap:20px 14px}
+  & .sloy-home-fields label:has(#sloy-home-qty) input{margin-top:10px}
+  & .sloy-home-write #sloy-home-comment{display:block;margin-top:6px;font-size:14px;font-weight:450}
+  & .sloy-home-write h3+p{font-size:clamp(16px,1.12vw,22px)}
+  & #sloy-home-date{grid-template-columns:1fr 1.13fr;align-items:start;gap:6vw}
+  & .sloy-home-when{display:grid;gap:22px}
+  & .sloy-home-when h2{max-width:13.8em}
+  & .sloy-home-when label{display:grid;gap:10px;font-weight:620;font-size:18px;margin-top:10px}
+  & .sloy-home-when input{color:var(--dark);background:#fff;border:1.5px solid var(--dark);border-radius:0;display:block;min-height:66px;padding:10px 16px;width:min(100%,410px);font-size:clamp(20px,1.9vw,38px);cursor:pointer}
+  & #sloy-home-timing{margin-top:-8px;font-size:16px}
+  & .sloy-home-warn{color:#921d11;font-weight:660}
+  & .sloy-home-calendar{display:grid;gap:28px}
+  & .sloy-home-days>div{border-top:1px solid;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:1.15em 0}
+  & .sloy-home-days>div:nth-child(2){color:var(--sky)}
+  & .sloy-home-days>div:last-child{border-bottom:1px solid}
+  & .sloy-home-days span{font-size:clamp(16px,1.23vw,24px);font-weight:540}
+  & .sloy-home-days strong{font:610 clamp(28px,3vw,65px)/1.14 var(--font);letter-spacing:-.01em;text-transform:uppercase}
+  & .sloy-home-timingnote{display:grid;gap:12px}
+  & .sloy-home-timingnote p:last-child{font-size:clamp(15px,1.06vw,20px)}
+  & #sloy-home-file{border-top:1px solid;background:#f4f3ed}
+  & #sloy-home-file .sloy-home-introline strong{display:block;margin-top:18px}
+  & .sloy-home-formats{display:grid;grid-template-columns:1fr 1fr;gap:var(--wide)}
+  & .sloy-home-formats>div{border-block:1px solid;display:grid;grid-template-columns:24% 1fr;gap:8%;align-items:center;padding:clamp(22px,2.5vw,56px) 0}
+  & .sloy-home-formats p{font-size:clamp(16px,1.13vw,23px);margin-top:12px}
+  & .sloy-home-formats p:last-child{font-weight:660}
+  & .sloy-home-formats button{padding:0;border:0;gap:10px;text-align:left;justify-content:start;font:610 clamp(23px,2vw,40px)/1.11 var(--font);letter-spacing:-.024em}
+  & .sloy-home-formats button::before{content:"";border-radius:50%;width:22px;height:22px;flex-shrink:0;box-sizing:border-box;border:1.5px solid var(--deep);background:white}
+  & .sloy-home-formats button[aria-pressed=true]::before{box-shadow:inset 0 0 0 4px #fff;background:var(--blue);border-color:var(--blue)}
+  & .sloy-home-formats button[aria-pressed=true]{color:var(--blue)}
+  & .sloy-home-papers{position:relative;aspect-ratio:840/1188;isolation:isolate}
+  & .sloy-home-papers img{position:absolute;inset:0;width:100%;background:white;box-shadow:0 4px 14px #15151a20;transform:rotate(8deg);transition:transform .33s}
+  & .sloy-home-papers img:first-child{transform:rotate(-8deg) translate(-3%,-7%)}
+  & .sloy-home-papers img:only-child{transform:rotate(6deg)}
+  & .sloy-home-formats>div:has([aria-pressed=true]) img{transform:rotate(0);mix-blend-mode:multiply}
+  & .sloy-home-filenote{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:-10px}
+  & .sloy-home-filenote a{font-weight:650}
+  & #sloy-home-proof{background:var(--sky);color:white}
+  & .sloy-home-checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.3vw}
+  & .sloy-home-checks h3{font:620 clamp(24px,2.3vw,52px)/1.15 var(--font);letter-spacing:-.02em;text-transform:none;margin:20px 0 10px}
+  & .sloy-home-checks p{font-size:clamp(16px,1.15vw,23px)}
+  & .sloy-home-fragment{position:relative;overflow:hidden;aspect-ratio:1.55;background:#fffdf6}
+  & .sloy-home-fragment img{position:absolute;width:264%;max-width:none;left:-5%;top:-112%;transition:transform .45s}
+  & .sloy-home-checks>div:nth-child(2) img{width:190%;left:-49%;top:-101%}
+  & .sloy-home-checks>div:nth-child(3) img{width:195%;top:-91%;left:-17%}
+  @media(hover:hover) and (prefers-reduced-motion:no-preference){
+    & .sloy-home-fragment:hover img{transform:scale(1.13)}
+  }
+  & #sloy-home-proof>p{border-top:1px solid #ffffff80;padding-top:24px;max-width:100%;text-wrap:balance;font-weight:540;font-size:clamp(18px,1.6vw,30px)}
+  & #sloy-home-pickup{grid-template-columns:1fr 1fr;align-items:center;padding-block:var(--space)}
+  & .sloy-home-gate{width:100%}
+  & #sloy-home-pickup>div{display:grid;gap:17px}
+  & #sloy-home-pickup strong{font-size:clamp(20px,1.6vw,32px);line-height:1.25;margin:9px 0}
+  & #sloy-home-faq{border-block:1px solid var(--dark);grid-template-columns:1fr 1.25fr}
+  & .sloy-home-answers details{border-bottom:1px solid}
+  & .sloy-home-answers details:first-child{border-top:1px solid}
+  & .sloy-home-answers summary{padding:1.1em 0;list-style:none;display:flex;gap:30px;align-items:center;justify-content:space-between;line-height:1.22;font-size:clamp(19px,1.55vw,32px);text-decoration:none;letter-spacing:-.032em}
+  & .sloy-home-answers summary::-webkit-details-marker{display:none}
+  & .sloy-home-answers summary:after{content:'+';font-size:1.3em;line-height:1}
+  & .sloy-home-answers [open] summary{color:var(--blue)}
+  & .sloy-home-answers [open] summary:after{content:'−'}
+  & .sloy-home-answers p{margin:0 26px 1.32em 0}
+  & #sloy-home-end{display:grid;padding:var(--space) var(--pad) 30px;gap:36px;justify-content:stretch;background:white;border:0}
+  & .sloy-home-footmain{display:flex;align-items:end;gap:24px;justify-content:space-between}
+  & .sloy-home-footmain p{margin-top:14px}
+  & .sloy-home-back{background:var(--blue);color:white;font-size:clamp(16px,1.3vw,28px);padding:16px 22px;font-weight:620;white-space:nowrap}
+  & #sloy-home-end nav{margin:0;flex-wrap:wrap;border-top:1px solid;padding-top:22px;font-size:clamp(16px,1.16vw,24px)}
+  & #sloy-home-end nav a{color:inherit}
+  & .sloy-home-stamp svg{display:block;width:100%;max-height:41svh;color:var(--sky)}
+  & #sloy-home-end>p{font-size:15px;max-width:none}
+  @media(max-width:1180px){
+    & .sloy-home-formats>div{grid-template-columns:1fr;gap:14px;align-content:start}
+    & .sloy-home-papers{width:min(34%,148px);margin:12px auto}
+  }
+  @media(max-width:1040px){
+    & .sloy-home-top .sloy-home-menu{display:block;border:1px solid;padding:8px 14px;min-height:40px;margin-left:auto}
+    & .sloy-home-top nav{position:absolute;inset:100% 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:5px 14px;background:white;border-block:2px solid;padding:12px 0}
+    & .sloy-home-top nav a{padding:10px 3px;font-size:16px}
+    & .sloy-home-top nav a:last-child{grid-column:1/-1;text-align:center}
+    & #sloy-home-date{gap:4vw}
+    & #sloy-home-pickup>div{gap:12px}
+    & .sloy-home-days>div{gap:6px}
+  }
+  @media(max-width:850px){
+    & .sloy-home-stage{--type-size:clamp(36px,6.8vw,56px);--wide:30px}
+    & .sloy-home-introline,& #sloy-home-date,& #sloy-home-pickup,& #sloy-home-faq{grid-template-columns:1fr;gap:22px}
+    & .sloy-home-when h2{max-width:20em}
+    & .sloy-home-days>div{padding:16px 0}
+    & .sloy-home-gate{width:min(100%,520px);justify-self:center}
+    & .sloy-home-footmain{align-items:start;flex-direction:column}
+    & #sloy-home-end nav{gap:18px 30px;justify-content:start}
+    & .sloy-home-checks{gap:18px}
+  }
+  @media(max-width:660px){
+    & .sloy-home-stage{--type-size:clamp(33px,9.35vw,54px);--wide:26px;--space:46px}
+    & .sloy-home-unit p{font-size:16px}
+    & .sloy-home-formats,& .sloy-home-checks{grid-template-columns:1fr;gap:26px}
+    & .sloy-home-fields .sloy-home-alternatives label{min-height:38px}
+    & .sloy-home-checks h3{margin:15px 0 8px}
+    & .sloy-home-formats>div{padding:22px 0 0;border-bottom:none}
+    & .sloy-home-formats button{font-size:25px}
+    & .sloy-home-papers{margin:9px auto;width:30%}
+    & .sloy-home-filenote{margin:0;padding-top:18px;border-top:1px solid}
+    & .sloy-home-answers summary{gap:12px}
+    & #sloy-home-end{gap:28px}
+    & #sloy-home-end nav{display:grid;gap:14px}
+    & .sloy-home-when{gap:14px}
+    & .sloy-home-when input{min-height:54px;width:100%;max-width:100%}
+    & .sloy-home-days>div{flex-direction:column;align-items:start}
+    & #sloy-home-timing{font-size:14px}
+  }
+}

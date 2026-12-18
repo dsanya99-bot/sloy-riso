@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 865" width="1000" height="865" role="img" aria-label="Синие ворота корпуса Б, оранжевая метка у выдачи">
+<defs>
+ <pattern id="a" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 4H8" stroke="#153db7" stroke-width="3"/></pattern>
+ <pattern id="b" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#153db7"/></pattern>
+ <pattern id="bars" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M3 0v19" stroke="#fffdf6" stroke-width="2"/></pattern>
+</defs>
+<path fill="#fffdf6" d="M0 0H1000V865H0z"/>
+<path fill="#153db7" fill-rule="evenodd" d="M0 0H1000V865H0z M130 678V392a370 370 0 0 1 740 0v286Z"/>
+<path d="M130 678V392a370 370 0 0 1 740 0v286H725V382a310 310 0 0 0-595 10Z" fill="url(#a)"/>
+<g fill="#153db7">
+<path d="M190 661V420L583 217V665Z" fill="url(#b)"/>
+<path d="M199 450H785V670H199z"/>
+<path d="M245 457V353L603 310V456" fill="url(#a)"/>
+<path d="M154 413 778 392 803 437H155Z"/>
+<path d="M149 428h637v8H149z" fill="#fffdf6"/>
+<path d="M244 457h290v146H244zm338-3h128v209H582z" fill="#fffdf6"/>
+<path d="M257 471h260v119H257z" fill="url(#a)"/>
+<path d="M594 466h107v199H594z" fill="url(#b)"/>
+<path d="M587 467h13v198h-13zm92 91h10v32h-10z"/>
+<path d="M228 604h320v12H228z" fill="#fffdf6"/>
+<path d="M267 466h11v134h-11zm99 0h8v134h-8zm81 0h8v134h-8z"/>
+<path d="M232 668h527l241 197H0z" fill="#fffdf6"/>
+<path d="M256 669h395L284 865H0Z" fill="url(#a)"/>
+<path d="M0 300 248 408v269L0 853ZM1000 300 745 408v269l255 176Z"/>
+<path d="M0 342 223 431v231L0 810ZM1000 342 770 431v231L1000 810Z" fill="url(#bars)"/>
+<path d="M53 310 235 423v248L53 806M947 310 757 423v248l190 135" stroke="#fffdf6" fill="none" stroke-width="5"/>
+</g>
+<g fill="#ff5729" style="mix-blend-mode:multiply"><circle cx="412" cy="477" r="121"/></g>
+<text x="602" y="389" font-family="Arial, sans-serif" font-weight="700" font-size="157" fill="#153db7">Б</text>
+<path d="M409 713h180l12 14H386Z" fill="#ff5729" style="mix-blend-mode:multiply"/><path d="M390 736h217l12 14H367Z" fill="#ff5729" style="mix-blend-mode:multiply"/><path d="M371 759h254l12 14H348Z" fill="#ff5729" style="mix-blend-mode:multiply"/><path d="M352 782h291l12 14H329Z" fill="#ff5729" style="mix-blend-mode:multiply"/><path d="M333 805h328l12 14H310Z" fill="#ff5729" style="mix-blend-mode:multiply"/><path d="M314 828h365l12 14H291Z" fill="#ff5729" style="mix-blend-mode:multiply"/>
+</svg>

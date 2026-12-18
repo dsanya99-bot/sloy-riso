@@ -1,0 +1,43 @@
+.sloy-home-board.sloy-home-ab {
+  & .sloy-home-hero h1{word-spacing:.015em}
+  & .sloy-home-jump span[data-sloy-home-copy],& .sloy-home-entry>button span[data-sloy-home-copy]{font:inherit;display:inline;letter-spacing:inherit}
+  & :is(.sloy-home-action,.sloy-home-inks [aria-pressed=true],.sloy-home-presets [aria-pressed=true],.sloy-home-tiers [aria-pressed=true]){border-color:transparent!important}
+  & .sloy-home-jump a:first-child{border-color:transparent}
+  & .sloy-home-tiers button[aria-pressed=true]+button{border-left-color:transparent}
+  & .sloy-home-guide{display:inline-block;line-height:1;will-change:transform}
+  & .sloy-home-entry>div{justify-content:space-between;gap:3px 10px}
+  & .sloy-home-entry>div button{font-size:clamp(14px,1.05vw,20px)}
+  & .sloy-home-entry p+p{margin:12px 0 0}
+  & .sloy-home-entry strong{font-weight:700}
+  & .sloy-home-entry p:first-of-type{max-width:40ch}
+  & .sloy-home-layer{padding-block:clamp(44px,5vw,106px)}
+  & .sloy-home-explain h3{font-size:clamp(36px,4.1vw,82px);max-width:14em}
+  & .sloy-home-layer :is(.sloy-home-explain,.sloy-home-how){gap:16px}
+  & .sloy-home-about{margin-top:.4em}
+  & .sloy-home-formcost{display:flex;gap:18px;width:100%;padding:20px 0;border-block:1px solid #aaa}
+  & .sloy-home-formcost span{display:flex;flex:1;flex-direction:column;gap:5px;font-size:clamp(14px,1.05vw,20px);line-height:1.2}
+  & .sloy-home-formcost b{font-size:clamp(17px,1.45vw,28px);letter-spacing:-.04em;margin-top:auto}
+  & .sloy-home-formcost i{display:block;height:32px;width:32px;border-radius:50%;margin-bottom:.3em;background:var(--blue)}
+  & .sloy-home-formcost span+span i{background:var(--orange)}
+  & .sloy-home-formcost span:last-child i{box-shadow:16px 0 var(--blue);position:relative}
+  & .sloy-home-formcost span:last-child i:after{content:"";border-radius:50%;position:absolute;inset:0;background:#151523;clip-path:circle(50% at 100% 50%)}
+  & .sloy-home-status{font-size:clamp(15px,1.1vw,22px);font-weight:620;line-height:1.3;text-align:center;max-width:46ch;min-height:2.6em;text-wrap:balance}
+  & .sloy-home-layer .sloy-home-artwork{gap:16px}
+  & .sloy-home-compare .sloy-home-crop{aspect-ratio:1.19}
+  & .sloy-home-compare .sloy-home-crop .sloy-home-sheet{transform:translate(-50%,-31.2%)}
+  & .sloy-home-inks button:hover,& .sloy-home-arttabs button:hover{opacity:.82}
+  & .sloy-home-arttabs{order:-1}
+  & .sloy-home-hero p:last-child{font-weight:520}
+  @media(max-width:680px){
+    & .sloy-home-jump a .sloy-home-guide{display:inline-block}
+    & .sloy-home-formcost{gap:10px;padding:12px 0}
+    & .sloy-home-formcost span{font-size:14px}
+    & .sloy-home-formcost b{font-size:16px}
+    & .sloy-home-layer .sloy-home-explain{gap:14px}
+    & .sloy-home-explain h3{font-size:clamp(34px,10vw,50px)}
+    & .sloy-home-entry p+p{margin-top:4px}
+  }
+  @media(max-height:734px) and (max-width:470px){
+    & .sloy-home-jump a .sloy-home-guide{font-size:14px}
+  }
+}

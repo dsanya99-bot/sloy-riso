@@ -1,0 +1,95 @@
+/* The resting positions are the complete page, including when motion is disabled. */
+.sloy-home-board.sloy-home-ab[data-sloy-home-page] {
+  & .sloy-home-top .sloy-home-motion{border:0;order:2;padding:0;min-height:40px;flex-shrink:0;width:38px;display:grid;place-items:center;color:var(--blue)}
+  & .sloy-home-motion svg{width:25px;height:25px}
+  & .sloy-home-motion:hover{background:#eceeff}
+  & .sloy-home-hero{position:relative}
+  & .sloy-home-minimum{color:var(--blue)!important;position:relative;display:inline-block}
+  & .sloy-home-seal{position:absolute;display:block;width:clamp(100px,10.5vw,190px);right:2vw;bottom:9%;border-radius:50%;isolation:isolate;transform:rotate(-10deg)}
+  & .sloy-home-seal svg{display:block;width:100%;overflow:visible}
+  & .sloy-home-ring{transform-origin:80px 80px}
+  & .sloy-home-register circle{transform-box:fill-box;transform-origin:center}
+  & .sloy-home-stage .sloy-home-seal:hover{scale:1.07}
+  & .sloy-home-stage .sloy-home-layer{border-top:0}
+  & .sloy-home-yard{isolation:isolate;position:relative;overflow:hidden;perspective:1300px;aspect-ratio:1000/865}
+  & .sloy-home-door{display:none;position:absolute;left:0;top:0;bottom:0;width:50%;transform-origin:0 50%;background:linear-gradient(0deg,#153db7 0 6%,transparent 6% 94%,#153db7 94%),repeating-linear-gradient(90deg,#153db7 0 7%,#fffdf6 7% 8%);border:4px solid #153db7;backface-visibility:hidden}
+  & .sloy-home-door:last-child{left:auto;right:0;transform-origin:100% 50%}
+  & .sloy-home-door:before{position:absolute;right:0;top:42%;content:"";width:31%;aspect-ratio:1/2;border-radius:999px 0 0 999px;background:var(--orange)}
+  & .sloy-home-door:last-child:before{right:auto;left:0;transform:rotate(180deg)}
+  & .sloy-home-stamp{overflow:hidden}
+  & .sloy-home-fragment{isolation:isolate}
+  & .sloy-home-top .sloy-home-logo svg{overflow:visible}
+  & .sloy-home-proofline{height:100%;width:2px;background:#141416;position:absolute;top:0;left:0}
+  @media(max-width:1150px) {
+    & .sloy-home-top{gap:15px}
+    & .sloy-home-seal{right:0;bottom:5%;width:96px}
+  }
+  @media(max-width:930px) {
+    & .sloy-home-seal{display:none}
+    & .sloy-home-yard{width:min(100%,520px);justify-self:center}
+  }
+  @media(max-width:480px){
+    & .sloy-home-top{gap:7px}
+    & .sloy-home-top .sloy-home-menu{font-size:14px;padding:8px 10px;min-height:36px}
+    & .sloy-home-top .sloy-home-motion{width:32px}
+  }
+  @media(max-width:392px){ & .sloy-home-top>span{display:none} }
+  &.sloy-home-moving{
+    & .sloy-home-hero h1{animation:sloy-home-impression 1.4s cubic-bezier(.22,.7,.19,1) both}
+    & .sloy-home-minimum{animation:sloy-home-inkshift 6s 1.6s ease-in-out infinite}
+    & .sloy-home-ring{animation:sloy-home-wheel 17s linear infinite;will-change:transform}
+    & .sloy-home-register circle:first-child{animation:sloy-home-touch 3.8s ease-in-out infinite}
+    & .sloy-home-register circle+circle{animation:sloy-home-touch 3.8s ease-in-out infinite reverse}
+    & .sloy-home-top .sloy-home-logo svg{animation:sloy-home-logoink 5.8s ease-in-out infinite}
+    & .sloy-home-door{display:block;transform:rotateY(calc(-103deg * var(--open,1)))}
+    & .sloy-home-door:last-child{transform:rotateY(calc(103deg * var(--open,1)))}
+    & .sloy-home-print{will-change:transform;translate:var(--fly,0) var(--rise,0);rotate:var(--twist,0deg)}
+    & .sloy-home-print:hover img{filter:contrast(1.05)}
+    & .sloy-home-print:hover{z-index:3}
+    & .sloy-home-spread.sloy-home-entrance .sloy-home-print{
+      animation:sloy-home-openfan 1.35s cubic-bezier(.18,.75,.15,1) both;
+      &:nth-child(2){animation-name:sloy-home-center}
+      &:nth-child(3){animation-delay:.09s}
+    }
+    & .sloy-home-checks .sloy-home-fragment{transform:scale(calc(.85 + var(--seen,1)*.15)) rotate(calc((1 - var(--seen,1))*8deg))}
+    & .sloy-home-checks img{scale:calc(1.25 - var(--seen,1)*.25)}
+    & .sloy-home-days>div strong{opacity:calc(.86 + .14 * var(--seen,1));transform:translateX(calc((1 - var(--seen,1))*-7px))}
+    & .sloy-home-motion[aria-pressed=true] svg{transition:transform .24s}
+    & .sloy-home-motion[aria-pressed=true]:hover svg{transform:rotate(90deg)}
+    & .sloy-home-answers details[open] p{animation:sloy-home-linein .38s ease-out}
+    & .sloy-home-count{animation:sloy-home-linein .38s cubic-bezier(.15,.64,.26,1)}
+    & .sloy-home-seal{transition:scale .3s}
+  }
+  &.sloy-home-still{
+    & .sloy-home-spread{--fold:0!important}
+    & .sloy-home-guide{transform:none!important}
+    & *{transition:none!important;animation:none!important}
+  }
+  @media(prefers-reduced-motion:reduce) {
+    &.sloy-home-moving .sloy-home-spread{--fold:var(--manual-fold,0)!important}
+    &.sloy-home-moving .sloy-home-hero h1{animation:sloy-home-impression 1.4s ease-out both!important}
+    &.sloy-home-moving .sloy-home-ring{animation:sloy-home-wheel 17s linear infinite!important}
+  }
+}
+@keyframes sloy-home-wheel{to{transform:rotate(360deg)}}
+@keyframes sloy-home-touch{0%,100%{transform:translateX(-6px)}35%{transform:translateX(12px)}70%{transform:translateX(0)}}
+@keyframes sloy-home-logoink{0%,70%,100%{transform:skewX(0deg);color:inherit}80%{transform:skewX(15deg);color:#153db7}90%{transform:skewX(-9deg);color:#ff5729}}
+@keyframes sloy-home-impression{
+  0%{transform:translateY(14px);text-shadow:-.19em -.07em 0 #153db7,.2em .13em 0 #ff5729;color:#15151a11;clip-path:inset(-20% 0 96%)}
+  42%{transform:translateY(0);text-shadow:-.045em -.02em 0 #153db7,.07em .04em 0 #ff5729;color:#15151ace;clip-path:inset(-20% 0 -20%)}
+  72%{text-shadow:.018em 0 0 #153db7,-.019em -.008em 0 #ff5729;color:#15151a}
+  100%{transform:none;text-shadow:0 0 0 transparent,0 0 0 transparent;clip-path:inset(-20% -4%)}
+}
+@keyframes sloy-home-inkshift{0%,72%,100%{text-shadow:0 0 #ff572900}80%{text-shadow:.052em .042em #ff5729}92%{text-shadow:-.025em .02em #ff5729}}
+@keyframes sloy-home-openfan{
+  0%{translate:calc(var(--side)*-82%) 32%;rotate:calc(var(--side)*-18deg)}
+  36%{translate:calc(var(--side)*-62%) 6%;rotate:calc(var(--side)*-10deg)}
+  78%{translate:calc(var(--side)*3%) -2%;rotate:calc(var(--side)*1.6deg)}
+  100%{translate:0 0;rotate:0deg}
+}
+@keyframes sloy-home-center{
+  0%{translate:0 45%;rotate:-5deg}
+  50%{translate:0 -4%;rotate:1.2deg}
+  100%{translate:0 0;rotate:0deg}
+}
+@keyframes sloy-home-linein{0%{transform:translateY(.26em);opacity:.5}100%{transform:none;opacity:1}}
